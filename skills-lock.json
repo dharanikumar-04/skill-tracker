@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "impeccable": {
+      "commit": "150bd1753f44f6b4805e4437815e74edfe52836b",
+      "computedHash": "aa961604eb0ff06cbb77a93957b8cdf3d250a9effcd76ef034f8504ef668a340",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
+      "sourceType": "github"
+    },
+    "unslop": {
+      "commit": "620163eedb3529d9cd23a3994ed8d287d06f760d",
+      "computedHash": "34b16270083f9892424a0b41dec4d5f25a73709c9cffa7702e57c723000e6df5",
+      "skillPath": "skills/unslop/SKILL.md",
+      "source": "heydamir/unslop",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

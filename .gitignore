@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.vercel/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Test & coverage outputs
+coverage/
+playwright-report/
+test-results/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Local agent & engineering pack directories
+.agent/
+.agents/
+skill-tracker-agent-pack/
+skill-tracker-agent-pack
